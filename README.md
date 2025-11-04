@@ -26,8 +26,8 @@ It enables customers to browse, search, and purchase clothing products seamlessl
 | **Frontend** | HTML5, CSS3, JavaScript, Bootstrap |
 | **Backend** | PHP (Core) |
 | **Database** | MySQL |
-| **Tools** | Laragon / XAMPP, Git, VS Code |
-| **Design** | Figma, Canva |
+| **Tools** |  XAMPP, Git, VS Code |
+| **Design** | Figma |
 
 ---
 
