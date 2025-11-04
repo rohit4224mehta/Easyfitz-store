@@ -1,0 +1,44 @@
+.nav-item{
+    :hover{
+        color: rgb(0, 0, 0);
+    }
+}
+.dropdown-menu:hover{
+   
+        color: rgb(0, 0, 0);
+   
+}
+
+/* home section style  */
+
+.carousel-inner img {
+    width: 100%;
+    height: 100vh; 
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .carousel-inner img {
+        height: 50vh; /* Adjust for smaller screens */
+    }
+}
+/* footer secotin style  */
+/* .last-footer{
+   
+    margin-left: 360px;
+
+}
+footer {
+    background-color: #343a40;
+  }
+  footer ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  footer ul li a {
+    color: #adb5bd;
+    text-decoration: none;
+  }
+  footer ul li a:hover {
+    color: #ffffff;
+  } */
