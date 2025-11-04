@@ -32,3 +32,19 @@ It enables customers to browse, search, and purchase clothing products seamlessl
 ---
 
 ## 📂 Project Structure
+Easyfitz-store/
+├── Admin/
+│ ├── dashboard.php
+│ ├── manage_products.php
+│ └── ...
+├── guest-easyfitz/
+│ ├── index.php
+│ ├── product_details.php
+│ └── ...
+├── assets/
+│ ├── css/
+│ ├── js/
+│ └── images/
+├── database/
+│ └── easyfitz_db.sql
+└── README.md
